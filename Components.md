@@ -11,7 +11,7 @@
 	Wire,
 	Resistor 220,
 	Freenove control board &
-	Breadboard
+	Breadboard.
 -	Wood
 -	Plastic spyder
 -	Floss 
