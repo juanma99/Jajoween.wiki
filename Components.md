@@ -10,8 +10,8 @@
 	Big push button	,
 	Wire,
 	Resistor 220,
-	Freenove control board,
-	Breadboard,
+	Freenove control board &
+	Breadboard
 -	Wood
 -	Plastic spyder
 -	Floss 
