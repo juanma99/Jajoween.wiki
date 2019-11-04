@@ -2,16 +2,16 @@
 
 
 -	Doll head
--	Arduino kit
-o	LED
-o	USB cable
-o	Stepping motor
-o	Stepping motor driver
-o	Big push button	
-o	Wire
-o	Resistor 220
-o	Freenove control board
-o	Breadboard
+-	Arduino kit with: 
+	LED
+	USB cable
+	Stepping motor
+	Stepping motor driver
+	Big push button	
+	Wire
+	Resistor 220
+	Freenove control board
+	Breadboard
 -	Wood
 -	Plastic spyder
 -	Floss 
